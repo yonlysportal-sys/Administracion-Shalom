@@ -1,0 +1,7 @@
+
+{
+  "appId": "com.iglesiashalom.admin",
+  "appName": "Shalom Administración",
+  "webDir": "www",
+  "bundledWebRuntime": false
+}
